@@ -1,0 +1,36 @@
+# Byte-compiled / cache / temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Model files and large data
+*.h5
+*.pkl
+*.hdf5
+*.weights
+
+# Dataset
+dataset/
+data/
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Python build
+build/
+dist/
+*.egg-info/
